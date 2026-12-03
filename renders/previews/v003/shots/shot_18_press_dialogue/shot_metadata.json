@@ -1,0 +1,71 @@
+{
+  "shot_id": "shot_18_press_dialogue",
+  "storyboard_slide": 18,
+  "title": "Engineering Controls in Action",
+  "factory_layout": "80x50x12m Master Factory (Zone B inside Zone A)",
+  "camera": {
+    "name": "Shot18_Dialogue",
+    "location": [
+      11.2,
+      -4.5,
+      2.2
+    ],
+    "lens_mm": 28.0,
+    "resolution": [
+      1920,
+      1080
+    ]
+  },
+  "characters": [
+    {
+      "name": "Marker_Meister",
+      "location": [
+        7.8,
+        -9.2,
+        0.0
+      ],
+      "yaw_deg": -45,
+      "height_m": 1.78
+    },
+    {
+      "name": "Marker_Torq",
+      "location": [
+        9.6,
+        -8.8,
+        0.0
+      ],
+      "yaw_deg": -65,
+      "height_m": 1.62
+    },
+    {
+      "name": "Marker_Aura",
+      "location": [
+        14.2,
+        -9.0,
+        0.65
+      ],
+      "yaw_deg": -125,
+      "height_m": 0.85
+    }
+  ],
+  "equipment": {
+    "hydraulic_press_center": [
+      11.5,
+      -14.0,
+      0.0
+    ],
+    "chemical_trolley_center": [
+      4.5,
+      -14.0,
+      0.0
+    ]
+  },
+  "reference_images": [
+    "ref_1200t_press.jpg",
+    "ref_press_anatomy.png",
+    "ref_press_zoneB_concept.jpg",
+    "ref_meister_human.jpg",
+    "ref_torq_fox.jpg",
+    "ref_aura_drone.jpg"
+  ]
+}

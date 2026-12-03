@@ -2,6 +2,7 @@
 *.blend1
 *.blend2
 *.tmp
+*.zip
 __pycache__/
 *.pyc
 .DS_Store
