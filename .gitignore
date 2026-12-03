@@ -11,3 +11,8 @@ Thumbs.db
 .env
 *.pem
 *.key
+
+# Keep confidential storyboard files local unless repo is confirmed private
+references/storyboard/*.pptx
+references/storyboard/*.pdf
+references/storyboard/extracted_images/

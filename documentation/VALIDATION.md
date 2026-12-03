@@ -1,18 +1,21 @@
-# DICV Module 3 — Layout Validation (`v001`)
+# DICV Module 3 — Quality Validation (`v002`)
 
-> **Disclaimer:** Dimensions (`80 × 50 × 12 m`, `6 m` logistics route, `2.4 m` walkways) are **provisional eLearning layout specifications**. No engineering or structural approval is claimed.
+> **Disclaimer:** All factory dimensions (`80 × 50 × 12 m`, `6.0 m` logistics route, `2.4 m` walkways) and clearances are **provisional visualization specifications** pending SME validation.
 
-| Check | Status | Notes |
+| Validation Check | Status | Notes |
 | :--- | :--- | :--- |
-| Continuous truck assembly layout | **Pass (Blockout)** | 72 m continuous conveyor track (`X=-36..+36`) with 5 truck units |
-| Central logistics route connectivity | **Pass** | Full 80 m × 6 m route connected to West Vehicle Entrance |
-| Pedestrian walkway connectivity | **Pass** | Dual 2.4 m green walkways + West/East cross-walkways + exterior crosswalk |
-| Entrance placement | **Pass** | Separate Vehicle (`6.0 m`) & Pedestrian (`2.4 m`) entrances on West wall |
-| Equipment clearances | **Pass** | `3.5 m` clear separation between Chemical Trolley and Pressing Machine |
-| Crane pillar alignment | **Pass** | Two parallel rows (`Y=+10.5`, `Y=+18.5`) every `12 m` straddling assembly line |
-| Object intersections | **Pass** | Cross-walkway Z-fighting resolved (`2 mm` offset); zero mesh collisions |
-| Character scale | **Pass (Placeholder)** | `1.75–1.80 m` human/fox scale; `0.8 m` hovering Aura placeholder |
-| Camera visibility | **Pass** | All 12 mandatory 1920 × 1080 views verified unobstructed |
-| Hazard accuracy | **Pending Phase 6** | Blockout markers placed; full 12 revised HIRA hazards staged in Phase 6 |
-| Storyboard coverage | **Blocked on `.pptx`/`.pdf`** | Visual references covered; slide-by-slide manifest awaiting `.pptx`/`.pdf` |
-| Scene consistency & asset reuse | **Pass** | Single master `.blend` with 16 collections and instanced pillars |
+| One continuous factory environment | **Pass** | Single `80 × 50 × 12 m` master factory |
+| Zone B inside Zone A | **Pass** | Hydraulic Press (`X=+11.5, Y=-14.0`) integrated inside main factory |
+| Truck assembly extends longitudinally | **Pass** | `72 m` continuous track (`X=-36..+36`) |
+| Crane pillars & runway aligned | **Pass** | Twin pillar rows (`Y=+10.5`, `+18.5`) & yellow runways aligned |
+| Central logistics route continuous | **Pass** | Full `80 m × 6.0 m` route connected to West Vehicle Entrance |
+| Walkways on both sides | **Pass** | `2.4 m` green walkways on North & South sides + cross-walkways |
+| Entrances connect logically | **Pass** | Separate Vehicle (`6.0 m`) & Pedestrian (`2.4 m`) entrances on West wall |
+| Hydraulic press near chemical trolley | **Pass** | Chemical trolley (`X=+4.5`) beside press (`X=+11.5`) with `3.5 m` clearance |
+| All 12 required hazards represented | **Pass** | All 12 revised hazards staged in `HAZ_Unsafe_States` |
+| No unintended object intersections | **Pass** | Verified in `v002` renders; zero Z-fighting |
+| Consistent machine geometry | **Pass** | Single reusable `EQ_Hydraulic_Press` across all press views |
+| Consistent character scale | **Pass (Placeholders)** | Meister `1.78 m`, Torq `1.62 m` (bandage+brace), Aura `0.80 m` |
+| Camera continuity | **Pass** | Slides 5–7 share `10_Hazard_Workstation_Clean`; all 18 views rendered |
+| Clean render output | **Pass** | 1920 × 1080 PNGs, zero UI headers/speech bubbles |
+| No missing Blender asset dependencies | **Pass** | Self-contained procedural `.blend` |

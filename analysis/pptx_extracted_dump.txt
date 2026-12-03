@@ -1,0 +1,856 @@
+Total slides: 32
+
+=== SLIDE 1 ===
+SLIDE TEXTS:
+
+SPEAKER NOTES:
+  * Audio Script
+  * Aura (cheerful, congratulatory): Here is what we will explore in Block 3, Hazard Identification and Risk Assessment (HIRA) and Controls. Let's go!
+  * Developer Notes
+  * 1. Return to the journey map: Display the approved EHS Training Journey screen, retaining the six-block roadmap, black header, Life Meter, Reward Stars and light-grey Daimler shopfloor background.
+  * 2. Retain Block 1 completion: Keep the existing gold-and-red completion badge on DICV Safety Culture & Vision Zero and the first yellow Reward Star illuminated.
+  * 3. Block 2 completion: Highlight the pink Incident Management milestone with a gentle glow. Animate a second gold-and-red completion badge appearing beside it.
+  * 4. Reward Stars: Simultaneously illuminate the second star in the header. The first two stars must be yellow, with the remaining three grey.
+  * 5. Block 3 transition: Animate a glowing light travelling along the pathway from Incident Management to the blue Hazard Identification, Risk Assessment & Controls milestone. Highlight the blue milestone as the next active block.
+  * 6. HIRA topic pop-up: Open the updated HIRA panel, connected to the blue milestone. Display all ten topics in the approved order:
+  * Different Types of Hazards
+  * Hazard Identification Process
+  * Risk Control & Safe Operations
+  * Emergency Management
+  * Hierarchy of Controls
+  * Machine Safety
+  * MSRA and Buyoff
+  * LOTO
+  * Permit Systems, MSRA & Buy-off
+  * Hazardous Energy Control
+  * 7. Topic reveal: Reveal all ten rows together. Do not read the topics individually in the audio. Allow learners sufficient time to review the list.
+  * 8. Characters: Retain Meister, Torq and Aura in their established positions on the journey map. Aura provides the voice-over; no additional character dialogue or speech bubbles are required.
+  * 9. Learner progression: Enable the Next button after Aura's narration to begin Block 3. Keep the HIRA pop-up visible until the learner proceeds.
+  * 10. Important: This is one continuous transition screen, not two separate slides. The second completion badge and Reward Star appear first, followed by the Block 3 highlight and HIRA topic pop-up.
+  * 1
+IMAGES: image1.png
+
+=== SLIDE 2 ===
+SLIDE TEXTS:
+  - Scenerio 1
+SPEAKER NOTES:
+  * Audio script
+  * Meister (welcoming): Welcome back, Torq! It's great to have you on the shopfloor again. We are getting the workstation ready for a revised production process, and I would like you to be part of it.
+  * Torq (excited and confident): Thanks, Meister! This workstation already looks ready. Why wait? I can get started right away. Trust me, I'm a pro!
+  * Aura (friendly): Let's slow down for a moment, Torq. The area looks good, but we still need to follow the right safety steps before we begin. Let me walk you through what we should do first.
+  * Developer notes
+  * Show Meister, Torq and Aura at the revised workstation.
+  * Display each speech bubble as the respective character speaks.
+  * Meister welcomes Torq with a smile.
+  * Torq responds confidently with his signature pose.
+  * Aura gestures towards the workstation.
+  * Retain Torq's head bandage and left-leg brace for story continuity.
+  * Move to the activity after Aura completes her dialogue.
+  * 2
+IMAGES: image2.png
+
+=== SLIDE 3 ===
+SLIDE TEXTS:
+  - Quiz 1
+SPEAKER NOTES:
+  * Audio script
+  * Meister (encouraging): Take a look at the options on the screen, Torq, and think this through.
+  * Aura (instructive): Which of these actions should be completed before we start work at the revised workstation? Select all that apply and click Submit.
+  * Answer key
+  * Correct options:
+  * Identify possible hazards at the workstation.
+  * Assess the likelihood and severity of harm from these hazards.
+  * Determine appropriate controls to reduce the risks.
+  * Verify that the required controls are in place.
+  * Incorrect options:
+  * Start the work because the machine looks safe.
+  * Assume experienced operators can manage the risks.
+  * Feedback
+  * Correct — Aura (cheerful): Exactly! Let's see how HIRA brings these steps together.
+  * Incorrect — Aura (supportive): Not quite! Let's see what HIRA requires us to do before starting work.
+  * Developer notes
+  * Display Meister's and Aura's speech bubbles one after the other.
+  * Show Torq thinking, with gears appearing in his thought bubble.
+  * Torq has no dialogue.
+  * Allow learners to select multiple options.
+  * Enable Submit once at least one option is selected.
+  * Allow only one attempt.
+  * Correct: All four correct options are selected without selecting any incorrect options.
+  * Incorrect: Any other combination.
+  * Lock the selections after submission.
+  * Play the appropriate feedback.
+  * Move to the HIRA content reveal regardless of the response.
+  * Do not provide a retry option.
+  * 3
+IMAGES: image3.png
+
+=== SLIDE 4 ===
+SLIDE TEXTS:
+  - Content 1
+SPEAKER NOTES:
+  * Audio script
+  * Aura (explanatory): Now that we know the key steps before we start, let's see how they come together in HIRA.
+  * HIRA stands for Hazard Identification and Risk Assessment. It's a structured, step-by-step process to identify hazards, assess risks, determine appropriate controls and verify that the controls are in place.
+  * HIRA helps us spot potential hazards, manage risks and ensure a safe workplace before we start work.
+  * Developer notes
+  * Show only Aura on this slide.
+  * Display Aura's speech bubble first.
+  * Reveal the full form of HIRA.
+  * Reveal the four steps from left to right, in sync with the audio:
+  * Identify hazards
+  * Assess risks
+  * Determine controls
+  * Verify controls
+  * Briefly highlight each icon as Aura explains the corresponding step.
+  * Reveal the purpose of HIRA at the bottom of the screen.
+  * Move to the next slide after the narration is complete.
+  * 4
+IMAGES: image4.png
+
+=== SLIDE 5 ===
+SLIDE TEXTS:
+  - Workplace harassment
+  - Important note to developers: Workstation setup  must be done based on the developer notes given. Ensure to have what is highlighted in yellow in the notes section
+  - Scenerio 1
+SPEAKER NOTES:
+  * Subtitle: A Closer Look at Our Workstation
+  * Screen type: Conversation
+  * Audio script
+  * Meister (encouraging): Now that we understand why HIRA is important, let us take a closer look at our workstation. What hazards can you spot, Torq?
+  * Torq (confident): Those two arguing, the noisy drill and that hot component! Got them! That wasn't too difficult!
+  * Aura (playfully encouraging): You have spotted a few hazards, Torq! But there could be others that aren't so obvious. Let's find out!
+  * Developer notes
+  * Display Meister, Torq and Aura against the updated DICV truck chassis assembly workstation.
+  * Please note:
+  * person not to be on the cabin change to not maintaining three point contact while getting down from cabin
+  * Chemical container open + Labelling can be removed - for learners to identify
+  * Tied up hair to be consistently maintained
+  * Sharp edge - make them handle without PPE
+  * A man to stand below suspended load
+  * Reveal the speech bubbles sequentially, synchronised with the respective character audio.
+  * As Torq identifies each hazard, highlight the corresponding area and reveal its callout in sync with his dialogue:
+  * Workplace conflict.
+  * Excessive drilling noise.
+  * Hot component.
+  * Retain the three callouts until the end of the conversation.
+  * Keep the remaining nine hazards visible without callouts or highlights.
+  * Animate Aura's expression and gestures as she encourages learners to explore the workstation further.
+  * Automatically transition to the Can You Spot the Hazards? activity after Aura's dialogue.
+  * Maintain the same underlying workstation image across the conversation, activity and answer reveal screens.
+  * Visual correction required: The attached slide does not visibly show the forklift crossing the pedestrian walkway. Ensure all 12 agreed hazards are present in the master workstation image before development.
+  * 5
+IMAGES: image5.png
+
+=== SLIDE 6 ===
+SLIDE TEXTS:
+
+SPEAKER NOTES:
+  * Subtitle: Can You Spot the Hazards?
+  * Activity type: Hotspot identification
+  * Audio script
+  * Aura (encouraging): Take a closer look at the workstation and spot the hazards that Torq might have missed. Click on the areas where you notice something that could cause harm. Once you are done, click Submit.
+  * Correct answers
+  * Suspended axle assembly
+  * Exposed wiring
+  * Open chemical container
+  * Awkward posture
+  * Contaminated coolant tray
+  * Hot component
+  * Noisy impact wrench
+  * Forklift crossing walkway
+  * Oil spill
+  * Welding sparks near packaging
+  * Feedback
+  * Correct — Aura (cheerful): Great observation! You have spotted all the hazards. Let's review them.
+  * Incorrect — Aura (supportive): You haven't spotted them all correctly. Let's take a closer look.
+  * Developer notes
+  * Show only Aura on the left.
+  * Display the workstation as a large, clear image.
+  * Create ten correct clickable hotspots based on the answer key.
+  * Allow learners to select areas in the workstation image.
+  * Display a neutral selection marker wherever the learner clicks.
+  * Allow learners to remove a selection by clicking it again.
+  * Update the selection counter accordingly.
+  * Allow a maximum of ten selections.
+  * Do not reveal the correct hazard locations or labels before submission.
+  * Keep the Submit button enabled even if the learner has not found all ten hazards.
+  * Allow only one attempt.
+  * Correct: All ten correct hazards are selected.
+  * Incorrect: Any other combination.
+  * Lock the selections after submission.
+  * Play the appropriate feedback.
+  * Move to the answer reveal regardless of the response.
+  * 6
+IMAGES: image6.png
+
+=== SLIDE 7 ===
+SLIDE TEXTS:
+
+SPEAKER NOTES:
+  * Subtitle: Can You Spot the Hazards?
+  * Screen type: Answer reveal
+  * Audio script
+  * Aura (explanatory): Here are all 12 hazards, including the three Torq spotted earlier. Remember, even a clean and well-organised workstation can have hazards that we may not notice at first.
+  * Developer notes
+  * Use the same workstation image and camera angle as the previous activity.
+  * Show only Aura on the left.
+  * Do not display any speech bubbles.
+  * Highlight all ten correct hazard locations using magenta outlines.
+  * Reveal each hazard highlight as Aura names it.
+  * Display the corresponding hazard label.
+  * Keep the previously revealed highlights and labels visible.
+  * Display all ten correct hazards regardless of the learner's previous response.
+  * Do not display a Submit, Retry or Continue button.
+  * Move to the hazard classification activity after the narration.
+  * 7
+IMAGES: image7.png
+
+=== SLIDE 8 ===
+SLIDE TEXTS:
+
+SPEAKER NOTES:
+  * Correct Feedback
+  * Aura (cheerful): Excellent detective work! You've classified all ten hazards correctly.
+  * Incorrect Feedback
+  * Aura (encouraging): Let's review the correct matches and understand the different hazard types.
+  * OST (On-Screen Text)
+  * Instruction: Match each hazard observation to the correct hazard type.
+  * Left Panel Heading: Hazard Observations (Drag)
+  * Excessive drilling noise
+  * Exposed electrical wiring
+  * Open chemical container
+  * Awkward lifting posture
+  * Overflowing waste bin
+  * Hot component
+  * Forklift crossing walkway
+  * Fall risk
+  * Unsecured suspended axle assembly
+  * Welding sparks near packaging
+  * Right Panel Heading: Hazard Types (Drop the Matching Observation)
+  * Mechanical
+  * Electrical
+  * Chemical
+  * Ergonomic
+  * Biological
+  * Thermal
+  * Occupational Health
+  * Logistics
+  * Fall
+  * Fire
+  * Button: Submit
+  * Developer Notes
+  * Display Aura alongside the two activity panels, as shown in the reference image.
+  * Display the ten hazard observations with their respective icons as draggable options in the left panel.
+  * Display the ten hazard types with empty drop zones in the right panel.
+  * Shuffle the hazard observations to avoid direct alignment with the correct hazard types.
+  * Allow only one hazard observation per drop zone.
+  * Allow learners to rearrange their selections before submission.
+  * Enable the Submit button only after all ten observations have been matched.
+  * Correct answers:
+  * Mechanical → Unsecured suspended axle assembly
+  * Electrical → Exposed electrical wiring
+  * Chemical → Open chemical container
+  * Ergonomic → Awkward lifting posture
+  * Biological → Overflowing waste bin
+  * Thermal → Hot component
+  * Occupational Health → Excessive drilling noise
+  * Logistics → Forklift crossing walkway
+  * Fall → Fall risk
+  * Fire → Welding sparks near packaging
+  * Allow only one attempt.
+  * On submission:
+  * If all matches are correct, highlight them in green and play the correct feedback.
+  * If any match is incorrect, highlight the incorrect matches in red, play the incorrect feedback and reveal the correct answers in green.
+  * Disable further interaction after submission.
+  * Automatically transition to the subsequent hazard types content reveal slide once the feedback and answer reveal are complete.
+  * Note: The attached image represents the correct-answer reference. During the actual activity, the drop zones must initially be empty. Retain only the ten observations and ten hazard types shown, without adding any additional options.
+  * 8
+IMAGES: image8.png
+
+=== SLIDE 9 ===
+SLIDE TEXTS:
+
+SPEAKER NOTES:
+  * Subtitle: A Closer Look at the Hazard Types
+  * Screen type: Content reveal
+  * Audio script
+  * Aura (explanatory): Hazards can take many forms. Some are easy to spot, while others may not be immediately visible. Let's take a closer look at the different types of hazards.
+  * Mechanical hazards arise from moving parts or stored energy, such as moving machinery or suspended loads.
+  * Electrical hazards arise from exposure to electricity, such as exposed wiring.
+  * Chemical hazards arise from hazardous substances, such as chemical fumes and spills.
+  * Ergonomical hazards arise from poor body positioning, such as working in an awkward posture.
+  * Biological hazards arise from living organisms, such as bacteria and mould.
+  * Thermal hazards arise from extreme heat or cold, such as contact with hot surfaces.
+  * Occupational health hazards can affect our health over time, such as prolonged exposure to excessive noise.
+  * Logistics hazards arise from the movement of people, materials and vehicles, such as forklifts.
+  * Fall hazards include slips, trips and falls, such as slipping on an oil spill.
+  * Fire hazards arise from sources of ignition, such as welding sparks near combustible materials.
+  * Explosion hazards arise from the sudden release of energy, such as from pressurised systems.
+  * Environmental hazards can cause harm to the environment, such as chemical leaks.
+  * Psychological hazards arise from work-related stress, such as excessive work pressure.
+  * Sociological hazards arise from social factors at work, such as conflict and harassment.
+  * Now that we've identified and understood the different types of hazards, let's see how we assess their risks and determine the right controls through HIRA.
+  * Developer notes
+  * Show only Aura at the bottom left.
+  * Display the subtitle and the coloured hazard icon strip.
+  * Reveal each hazard type in sync with Aura's narration.
+  * Hazard type
+  * Corresponding icon
+  * Workplace image
+  * Short description and example
+  * Follow the order shown on the screen:
+  * First row, from left to right.
+  * Second row, from left to right.
+  * Briefly highlight the corresponding icon in the coloured strip at the bottom.
+  * Keep the previously revealed hazard types visible as the narration progresses.
+  * Display all fourteen hazard types by the end of the narration.
+  * Move to the next topic, How to Conduct HIRA, after the narration is complete.
+  * 9
+IMAGES: image9.png
+
+=== SLIDE 10 ===
+SLIDE TEXTS:
+
+SPEAKER NOTES:
+  * Subslide 3.1: From Hazards to Risks
+  * Screen type: Conversation
+  * Audio script
+  * Meister (explaining): We've identified several hazards, but that's not enough. We need to evaluate the risks and decide the right controls.
+  * Torq (overconfident): Leave it to me, Meister! I can fix them all right away. Trust me, I'm a pro!
+  * Aura (encouraging): I like your enthusiasm, Torq! But hold on. Let's first follow a structured HIRA process to know which risks to address and how.
+  * Developer notes
+  * Show Meister, Torq and Aura at the same truck assembly workstation.
+  * Display the speech bubbles in sync with the audio.
+  * Meister looks thoughtful as he explains the need for risk assessment.
+  * Torq responds confidently with his signature expression.
+  * Aura responds cheerfully and gestures towards the workstation.
+  * Move to the activity after Aura completes her dialogue.
+  * 10
+IMAGES: image10.png
+
+=== SLIDE 11 ===
+SLIDE TEXTS:
+
+SPEAKER NOTES:
+  * Subslide 3.2: Build the HIRA Process
+  * Activity type: Drag-and-drop sequencing
+  * Audio script
+  * Aura (challenging): We've listed a few hazards from our truck assembly workstation. Can you arrange the HIRA steps in the right order to manage them? Drag the steps into the correct sequence and click Submit.
+  * Feedback
+  * Correct — Aura (cheerful): Spot on! You've got the HIRA sequence right. Let's see how each step works.
+  * Incorrect — Aura (supportive): The order matters! Let's go through the correct HIRA process.
+  * Developer notes
+  * Correct sequence
+  * Step 1: Define the activity
+  * Step 2: Identify hazards
+  * Step 3: Assess risk
+  * Step 4: Determine controls
+  * Step 5: Implement and verify
+  * Display three hazards identified in the earlier activity:
+  * Suspended load
+  * Exposed electrical wiring
+  * Oil spill on the floor
+  * Display the five HIRA steps in shuffled order.
+  * Provide five numbered drop boxes.
+  * Allow learners to drag and arrange the steps.
+  * Allow learners to rearrange the steps before submission.
+  * Do not indicate correct or incorrect placement during the activity.
+  * Enable Submit once all five steps are placed.
+  * Allow only one attempt.
+  * Correct: All five steps are placed in the correct sequence.
+  * Incorrect: Any other sequence.
+  * Lock the activity after submission.
+  * Play the appropriate feedback.
+  * Move to the HIRA process content reveal.
+  * 11
+IMAGES: image11.png
+
+=== SLIDE 12 ===
+SLIDE TEXTS:
+
+SPEAKER NOTES:
+  * Audio Script
+  * Aura (informative): Here's the HIRA process. It's a simple five-step approach that helps us turn hazard identification into action.
+  * First, define the activity by breaking the job into logical steps. This helps us understand exactly what the work involves.
+  * Next, identify anything that could cause harm during the activity.
+  * Then, assess the risk by considering how likely the harm is to occur and how serious its consequences could be.
+  * Based on the risk assessment, determine suitable control measures using the Hierarchy of Controls.
+  * Finally, implement the controls, verify that they are effective and review them whenever necessary, at times of changes or incidents.
+  * Following these five steps helps us manage risks systematically rather than relying on assumptions.
+  * Developer Notes
+  * Display Aura and Torq as shown in the reference.
+  * Reveal the five HIRA steps sequentially from left to right.
+  * Display the corresponding icon and description with each step.
+  * Animate the connecting arrows to indicate the process flow.
+  * Retain the completed five-step process on the screen at the end of the narration.
+  * Transition to Expected Outcomes of HIRA
+  * 12
+IMAGES: image12.png
+
+=== SLIDE 13 ===
+SLIDE TEXTS:
+
+SPEAKER NOTES:
+  * Audio Script
+  * Aura (informative): So, what should we achieve through HIRA?
+  * First, identify the significant hazards associated with the activity.
+  * Next, prioritise the actions needed to address them based on the risks involved.
+  * Implement the appropriate controls to reduce these risks.
+  * Finally, verify that the controls are effective and close the actions only when the risks have been reduced to an acceptable level.
+  * Remember, HIRA is not just about identifying hazards. It's about taking action to manage them.
+  * Developer Notes
+  * Display Aura and Torq alongside the content panel.
+  * Reveal the four expected outcomes sequentially.
+  * Animate a green check mark against each outcome as it is explained.
+  * Highlight the final outcome to reinforce the importance of verifying control effectiveness.
+  * Transition to Risk Control & Safe Operations.
+  * 13
+IMAGES: image14.png, image13.png
+
+=== SLIDE 14 ===
+SLIDE TEXTS:
+  - Proposed Solutions
+  - Install a protective welding enclosure with ventilation systems
+SPEAKER NOTES:
+  * 14
+IMAGES: image17.png, image16.png, image15.png
+
+=== SLIDE 15 ===
+SLIDE TEXTS:
+  - Install a protective welding enclosure with ventilation systems
+SPEAKER NOTES:
+  * Audio Script
+  * Aura (interactive): All five solutions address the same hazard in different ways. Can you rank them from the most effective to the least effective? Drag the solutions into the correct order and click Submit.
+  * Correct Feedback – Aura (appreciative): Brilliant! You've ranked the controls correctly.
+  * Incorrect Feedback – Aura (informative): Some controls offer greater protection than others. Let's see why.
+  * Developer Notes
+  * Display the five proposed solutions as draggable cards in a shuffled order.
+  * Provide five drop zones arranged vertically from Most Effective to Least Effective.
+  * Allow learners to rearrange their responses before submission.
+  * Correct ranking:
+  * Redesign the assembly to eliminate welding.
+  * Replace welding with a suitable lower-hazard joining method.
+  * Install a protective welding enclosure.
+  * Install warning signs indicating that welding work is in progress.
+  * Provide suitable welding PPE.
+  * Allow one attempt only.
+  * Play the appropriate feedback and reveal the correct ranking if required.
+  * Automatically transition to The Hierarchy of Controls.
+  * 15
+IMAGES: image18.png
+
+=== SLIDE 16 ===
+SLIDE TEXTS:
+  - Install a protective welding enclosure with ventilation systems
+SPEAKER NOTES:
+  * Audio Script
+  * Meister (informative): Here's the Hierarchy of Controls. It helps us choose the most effective methods to eliminate or reduce risks to an acceptable level.
+  * Elimination is the most effective approach. In our example, redesigning the assembly to remove the need for welding eliminates the welding hazard.
+  * If elimination is not possible, consider substitution. We could replace welding with a suitable joining method that presents fewer hazards.
+  * Next are engineering controls. Installing a protective welding enclosure helps isolate people and nearby materials from the welding sparks.
+  * Administrative controls change the way people work. For example, installing warning signs alerts employees that welding work is in progress.
+  * Finally, personal protective equipment, or PPE, helps protect employees from exposure to the hazard.
+  * Always consider the higher levels of control first. Where necessary, use a combination of controls to achieve adequate protection.
+  * Developer Notes
+  * Display Meister, Torq and Aura alongside the hierarchy graphic.
+  * Reveal the five levels sequentially from top to bottom.
+  * Display the corresponding welding example with each level.
+  * Animate the effectiveness indicator from Most Effective to Least Effective.
+  * Highlight each level during its explanation.
+  * Retain the completed hierarchy at the end of the narration.
+  * Transition to Control the Hazard.
+  * 16
+IMAGES: image19.png
+
+=== SLIDE 17 ===
+SLIDE TEXTS:
+
+SPEAKER NOTES:
+  * Audio Script
+  * Aura (interactive): Let's take a closer look at this hydraulic press. It has several engineering controls that help protect employees from machine hazards. Click each highlighted area to discover how it works.
+  * Hotspot 1 – Fixed Guard
+  * Aura (informative): A fixed guard creates a physical barrier that prevents contact with hazardous moving parts.
+  * Hotspot 2 – Interlocked Guard
+  * Aura (informative): An interlocked guard prevents hazardous machine operation when the guard is open.
+  * Hotspot 3 – Presence-Sensing Device
+  * Aura (informative): A presence-sensing device, such as a light curtain, detects entry into the danger zone and triggers a safe machine response.
+  * Hotspot 4 – Two-Hand Controls
+  * Aura (informative): Two-hand controls require the operator to use both hands to activate the machine, helping keep them away from the danger zone during activation.
+  * Completion Audio – Aura: These engineering controls help reduce exposure to machine hazards. Let's see how they work together.
+  * Developer Notes
+  * Display Aura alone alongside the hydraulic press.
+  * Provide four clickable hotspots corresponding to:
+  * Fixed guard.
+  * Interlocked guard.
+  * Presence-sensing device.
+  * Two-hand controls.
+  * Highlight the respective machine component when a hotspot is selected.
+  * Display its name and short description while the corresponding audio plays.
+  * Change the hotspot appearance to indicate completion.
+  * Allow learners to explore the hotspots in any order.
+  * Prevent overlapping audio playback.
+  * This is an exploratory interaction, not a scored assessment. No correct or incorrect feedback is required.
+  * Once all four hotspots have been explored, play the completion audio and automatically transition to Engineering Controls in Action.
+  * 17
+IMAGES: image20.png
+
+=== SLIDE 18 ===
+SLIDE TEXTS:
+  - Engineering Controls in Action
+SPEAKER NOTES:
+  * Audio Script
+  * Meister (informative): With the right engineering controls, we can minimise risks at the source.
+  * Torq (impatient): See, these are fitted. Let's move on already?
+  * Aura (cheerful): And the best part is, they protect people while allowing production to continue smoothly!
+  * Developer Notes
+  * Retain the hydraulic press from the previous screen.
+  * Display all three characters.
+  * Reveal the speech bubbles sequentially in sync with the audio.
+  * Highlight the four engineering controls on the machine:
+  * Fixed guard.
+  * Interlocks.
+  * Sensor devices, such as light curtains.
+  * Two-hand controls.
+  * Display the corresponding labels and descriptions.
+  * Retain all four labels at the end.
+  * Transition to the machine stoppage scenario.
+  * 18
+IMAGES: image21.png
+
+=== SLIDE 19 ===
+SLIDE TEXTS:
+
+SPEAKER NOTES:
+  * Audio Script
+  * Meister (concerned): It's not over yet! Looks like the fixture has jammed. We will need to get it checked.
+  * Torq (excited): A jam? Finally, something I can fix!
+  * Aura (playfully cautioning): Easy, Mr Fix-it! Your last adventure earned you that bandage. Let's check a few things first!
+  * Developer Notes
+  * Retain the same hydraulic press and shopfloor environment.
+  * Indicate that the machine has stopped due to a jam.
+  * Use a visual alert to draw attention to the affected area.
+  * Reveal the speech bubbles sequentially.
+  * Show Torq eager to intervene, with Aura cautioning him before he approaches the machine.
+  * Do not depict Torq reaching into the machine or attempting to clear the jam.
+  * Transition to What's Safe and What's Not?
+  * 19
+IMAGES: image22.png
+
+=== SLIDE 20 ===
+SLIDE TEXTS:
+
+SPEAKER NOTES:
+  * Audio Script
+  * Aura (interactive): Let's test your machine safety instincts! Match each situation with the safest response and click Submit.
+  * Correct Feedback – Aura (cheerful): Great choices! You've identified the safe response to every situation.
+  * Incorrect Feedback – Aura (reassuring): Knowing the right response can prevent an injury. Let's review these safety practices.
+  * Developer Notes
+  * Display the four machine safety situations with their corresponding images.
+  * Display the four draggable response options.
+  * Provide one drop zone against each situation.
+  * Allow learners to change their responses before submission.
+  * Correct matches:
+  * Working close to a moving part and a pinch point → Keep clear of danger zones and moving parts.
+  * Bypassing an interlock to speed up production → Never bypass or defeat safety devices.
+  * Assuming the emergency stop makes it safe to reach inside the machine → Follow the required isolation procedure before intervention.
+  * Preparing to start the machine for the shift → Perform pre-use checks and follow the approved SOP.
+  * Correct answer sequence as per the PDF: B, C, D, A.
+  * Allow one attempt only.
+  * Play the appropriate feedback and reveal the correct matches if required.
+  * Automatically transition to Machine Safety.
+  * 20
+IMAGES: image23.png
+
+=== SLIDE 21 ===
+SLIDE TEXTS:
+
+SPEAKER NOTES:
+  * Audio Script
+  * Meister/Aura (informative): Machine safety involves identifying machine hazards, using appropriate safeguards and following safe operating practices to prevent injuries.
+  * First, recognise the machine's danger zones. These include moving and rotating parts, points of operation, pinch points and areas where crushing, cutting or entanglement could occur. Flying particles can also cause injuries.
+  * Next, understand the safeguards provided on the machine. Fixed and interlocked guards, presence-sensing devices and two-hand controls help prevent exposure to dangerous parts. Always understand their purpose and limitations.
+  * Safety devices and emergency stops also play an important role. However, an emergency stop is not a substitute for machine guarding or energy isolation. Never bypass or defeat a safety device.
+  * Finally, follow safe operating practices. Perform pre-use checks, operate machines only if authorised, follow the approved SOP and maintain a safe working position. Ensure guards are in place and report any defects or abnormal conditions.
+  * Developer Notes
+  * Display all three characters alongside the four machine safety content panels.
+  * Play Meister's introductory dialogue.
+  * Reveal the four panels sequentially:
+  * Machine Hazards & Danger Zones.
+  * Machine Safeguarding.
+  * Safety Devices & Emergency Stops.
+  * Safe Machine Operation.
+  * Highlight the relevant image and bullet points as each panel is explained.
+  * Retain previously revealed panels.
+  * Transition back to the stopped hydraulic press scenario.
+  * 21
+IMAGES: image24.png
+
+=== SLIDE 22 ===
+SLIDE TEXTS:
+
+SPEAKER NOTES:
+  * Audio Script
+  * Torq (confident but questioning): The machine's stopped. No movement, no danger. Right?
+  * Meister (questioning): What about the energy that's still inside the machine?
+  * Aura (playfully cautioning): A sleeping machine isn't necessarily a safe machine, Torq!
+  * Developer Notes
+  * Display the stopped hydraulic press with all three characters.
+  * Reveal Torq's speech bubble first, followed by Meister's and Aura's.
+  * Show Torq looking confident initially and then thoughtful.
+  * Retain the machine in a stationary condition.
+  * Reinforce that the absence of movement does not establish a safe condition.
+  * Transition to Ready to Restart?
+  * 22
+IMAGES: image25.png
+
+=== SLIDE 23 ===
+SLIDE TEXTS:
+
+SPEAKER NOTES:
+  * Audio Script
+  * Aura (interactive): Before returning a machine to service, there are a few important conditions we must confirm. Can you identify them? Select all that apply and click Submit.
+  * Correct Feedback – Aura (appreciative): Exactly! All these conditions must be confirmed before restarting.
+  * Incorrect Feedback – Aura (cautioning): A safe restart requires more than completing the repair. Let's review the requirements.
+  * Developer Notes
+  * Display Aura alone with the six multiple-select options.
+  * Allow learners to select or deselect options before submission.
+  * Correct answers:
+  * Maintenance work has been completed.
+  * All safeguards have been restored.
+  * Personnel and tools are clear.
+  * The approved return-to-service and restart procedure is followed.
+  * Treat production running behind schedule and the machine looking safe from outside as incorrect options.
+  * Allow one attempt only.
+  * Play the appropriate feedback and reveal the correct selections if required.
+  * Automatically transition to Lockout/Tagout (LOTO).
+  * 23
+IMAGES: image26.png
+
+=== SLIDE 24 ===
+SLIDE TEXTS:
+  - Lock Out/Tag Out/Try Out?
+SPEAKER NOTES:
+  * Audio Script
+  * Aura (informative): A machine may have stopped, but hazardous energy can still be present. This is why we need Lockout/Tagout, commonly known as LOTO.
+  * LOTO is a safety procedure used to control hazardous energy and prevent unexpected machine start-up during activities such as cleaning, jam clearing, maintenance or servicing.
+  * Hazardous energy can take different forms. These include electrical energy, mechanical energy from moving or stored components, pneumatic energy from compressed air and hydraulic energy from pressurised fluids.
+  * Before intervention, follow the approved LOTO procedure.
+  * Identify the relevant energy sources and stop the machine. Isolate the energy sources, apply the required locks and tags, and release or safely control any stored energy. Finally, verify that isolation is effective before starting work.
+  * Remember, only authorised and competent persons may carry out the intervention.
+  * Once the work is completed, ensure all safeguards are restored and the area is clear of personnel and tools. Follow the approved procedure for removing locks and tags and returning the machine to service.
+  * Never assume that a stopped machine is safe to work on.
+  * Developer Notes
+  * Display Aura alone alongside the LOTO content panel.
+  * Reveal the LOTO definition first.
+  * Reveal the four types of hazardous energy individually:
+  * Electrical.
+  * Mechanical.
+  * Pneumatic.
+  * Hydraulic.
+  * Reveal the five illustrated LOTO steps sequentially:
+  * Stop the machine.
+  * Isolate energy sources.
+  * Apply locks and tags.
+  * Release or control stored energy.
+  * Verify isolation.
+  * Animate the connecting arrows in sync with the narration.
+  * Reveal the Safe Intervention and Restart panel.
+  * Highlight each safety requirement as it is explained.
+  * Transition to MSRA – Same Workstation, Different Job.
+  * 24
+IMAGES: image27.png
+
+=== SLIDE 25 ===
+SLIDE TEXTS:
+
+SPEAKER NOTES:
+  * Audio Script
+  * Meister (informative): We've just seen how machine safety and LOTO help protect us during machine operation and intervention. Here's our next task, team! Engineering needs us to extend the safety enclosure of this hydraulic press before production begins.
+  * Torq (overconfident): We've already done HIRA! Another risk assessment? That's unnecessary! Trust me, I'm a pro!
+  * Aura (playfully questioning): Not so fast, Mr Pro! It's the same workstation, but a different job. Do you think our existing HIRA covers this modification too? Let's find out!
+  * Developer Notes
+  * Retain the hydraulic press and established shopfloor environment.
+  * Display all three characters, with Meister holding the engineering drawing.
+  * Indicate the proposed safety enclosure extension using a blue dashed outline.
+  * Highlight the proposed extension when Meister introduces the task.
+  * Reveal the speech bubbles sequentially.
+  * Do not reveal the answer to Aura's question at this stage.
+  * Ensure the proposed modification is not shown as work already in progress.
+  * Transition to Activity: HIRA or MSRA?
+  * 25
+IMAGES: image28.png
+
+=== SLIDE 26 ===
+SLIDE TEXTS:
+
+SPEAKER NOTES:
+  * Audio Script
+  * Aura (interactive): Let's look at some shopfloor activities. Can you identify which require HIRA and which require MSRA? Drag each activity into the correct category and click Submit.
+  * Correct Feedback – Aura (cheerful): Perfect match! You've identified the difference between routine and non-routine activities.
+  * Incorrect Feedback – Aura (informative): HIRA covers routine activities, while MSRA addresses non-routine activities. Let's understand this better.
+  * Developer Notes
+  * Display Aura alone against the shopfloor background.
+  * Display the six activity cards in a mixed order.
+  * Provide two drop zones:
+  * HIRA (Routine Activities).
+  * MSRA (Non-Routine / High-Risk Activities).
+  * Allow multiple activity cards in each category.
+  * Allow learners to move cards between categories before submission.
+  * Correct classification:
+  * HIRA
+  * Daily operation of a hydraulic press.
+  * Regular truck component assembly.
+  * Routine material movement using a forklift.
+  * MSRA
+  * Extension of a machine safety enclosure.
+  * Installation of a new machine.
+  * Dismantling an existing machine.
+  * Allow one attempt only.
+  * Play the appropriate feedback and reveal the correct classification if required.
+  * Automatically transition to Understanding MSRA.
+  * 26
+IMAGES: image29.png
+
+=== SLIDE 27 ===
+SLIDE TEXTS:
+
+SPEAKER NOTES:
+  * Audio Script
+  * Aura (informative): Now that we've identified some of the activities that require an MSRA, let's understand how it is carried out.
+  * MSRA stands for Method Statement and Risk Assessment. It is a risk assessment approach similar to HIRA, but it focuses on planning and safely executing a specific non-routine or high-risk activity.
+  * First, understand the job and break it down into individual work steps. These form the method statement.
+  * Next, identify the hazards associated with each work step and assess the risks involved.
+  * Finally, determine appropriate control measures and ensure they are in place before starting the work.
+  * Following this approach helps us understand how the job can be carried out safely.
+  * Developer Notes
+  * Display Aura alone against the shopfloor background.
+  * Display the MSRA definition within the yellow rectangular content panel, not a speech bubble.
+  * Reveal the four steps sequentially:
+  * Understand the Job.
+  * Identify Hazards.
+  * Assess Risks.
+  * Implement Control Measures.
+  * Display the respective icons, images and descriptions in sync with the narration.
+  * Animate the downward arrows connecting the steps.
+  * Do not include an additional footer or conclusion dialogue.
+  * Transition directly to the opening Permits conversation, where the safety enclosure modification scenario is concluded.
+  * 27
+IMAGES: image30.png
+
+=== SLIDE 28 ===
+SLIDE TEXTS:
+
+SPEAKER NOTES:
+  * Audio Script
+  * Meister (informative): The MSRA for extending the safety enclosure is ready. We've defined the work steps, identified the hazards, assessed the risks and determined the required controls.
+  * Aura (playfully teasing): See, Mr Pro? Our existing HIRA covers routine machine operation, but this modification needs an MSRA. Same workstation, different job!
+  * Torq (enthusiastic): Alright, alright! MSRA done. So, can we finally start the work?
+  * Aura (informative): Not so fast, Torq! We still need to obtain the applicable Permit to Work. Remember, permits are required for specific high-risk activities. Let's find out which ones!
+  * Developer Notes
+  * Retain the same hydraulic press and proposed safety enclosure extension from the MSRA scenario.
+  * Display all three characters.
+  * Show Meister holding the completed MSRA document instead of the engineering drawing.
+  * Reveal the four speech bubbles in the following sequence:
+  * Meister.
+  * Aura.
+  * Torq.
+  * Aura.
+  * Ensure both violet speech bubbles belong to Aura, the yellow bubble belongs to Torq and the blue bubble belongs to Meister.
+  * Do not depict the modification work as having started.
+  * Use this conversation to conclude the MSRA scenario and introduce the Permit to Work concept.
+  * Transition to Activity: Which Permit Do We Need?
+  * 28
+IMAGES: image31.png
+
+=== SLIDE 29 ===
+SLIDE TEXTS:
+
+SPEAKER NOTES:
+  * Audio Script
+  * Aura (interactive): Different high-risk activities require different permits. Can you match each work activity with the correct permit? Drag the permits into the corresponding boxes and click Submit.
+  * Correct Feedback – Aura (cheerful): You've got them all right! Let's take a closer look at these permits.
+  * Incorrect Feedback – Aura (encouraging): Each permit serves a specific purpose. Let's understand when these permits are required.
+  * Developer Notes
+  * Display Aura alone alongside the five work activities and their corresponding images.
+  * Provide one drop zone against each activity.
+  * Display the five permit options as draggable cards.
+  * Shuffle the permit options so they do not directly align with their correct activities.
+  * Allow learners to rearrange the permits before submission.
+  * Correct matches:
+  * Welding the new safety enclosure support → Hot Work.
+  * Installing an overhead support above 2 m → Work at Height.
+  * Entering a designated inspection pit → Confined Space Entry.
+  * Excavating a cable trench more than 1 ft deep → Excavation.
+  * Lifting a heavy enclosure structure using a crane → Lifting Permit.
+  * Allow one attempt only.
+  * Play the appropriate feedback and reveal the correct matches if required.
+  * Automatically transition to Permit-to-Work Systems.
+  * 29
+IMAGES: image32.png
+
+=== SLIDE 30 ===
+SLIDE TEXTS:
+
+SPEAKER NOTES:
+  * Audio Script
+  * Aura (informative): A Permit to Work is a formal authorisation required before performing specific high-risk activities.
+  * Let's understand when each of these permits is required.
+  * A Hot Work Permit is required for activities such as welding, cutting, grinding, brazing or gas cutting that generate heat, sparks or open flames.
+  * A Work at Height Permit is required when working above two metres.
+  * A Confined Space Entry Permit is required before entering designated confined spaces, such as tanks, pits, vessels, ducts or sumps, where access may be restricted and potential hazards may exist.
+  * An Excavation Permit is required when excavating more than one foot in depth.
+  * A Lifting Permit is required when the load being lifted meets the applicable permit criteria.
+  * Obtaining the applicable permit is an important part of ensuring that high-risk work is properly authorised before it begins.
+  * Developer Notes
+  * Display Aura alone with the Permit to Work definition.
+  * Reveal the definition first, synchronised with the introductory narration.
+  * Reveal the five permit types sequentially:
+  * Hot Work.
+  * Work at Height.
+  * Confined Space Entry.
+  * Excavation.
+  * Lifting Permit.
+  * Display the corresponding image, icon and description for each permit.
+  * Highlight the relevant permit during its explanation.
+  * Retain the updated criteria:
+  * Work at Height: Above 2 m.
+  * Excavation: More than 1 ft in depth.
+  * Retain all five permit types on the screen at the end of the narration.
+  * Transition to Ready for Authorised Work!
+  * 30
+IMAGES: image33.png, image34.png
+
+=== SLIDE 31 ===
+SLIDE TEXTS:
+
+SPEAKER NOTES:
+  * Audio Script
+  * Meister (reassuring): With the risk assessment, HIRA or MSRA, controls in place and the required permits approved, we can now carry out the work safely.
+  * Aura (playfully teasing): Exactly! Whether it's a routine or non-routine activity, the required safety procedures must be followed. Did you hear that, Mr Pro? No room for your famous shortcuts!
+  * Torq (playfully reluctant): Okay, okay! Looks like my shortcuts need a holiday! I'll follow the process. Trust me, I'm a pro!
+  * Developer Notes
+  * Display all three characters against the same shopfloor background.
+  * Position Meister on the left, Aura in the centre and Torq on the right.
+  * Reveal their respective speech bubbles sequentially:
+  * Blue for Meister.
+  * Violet for Aura.
+  * Yellow for Torq.
+  * Show Meister giving a thumbs-up.
+  * Animate Aura teasing Torq in a friendly manner.
+  * Show Torq responding with a humorous, slightly reluctant expression.
+  * Reveal the Key Takeaway after Torq's dialogue.
+  * Key Takeaway: Assess the risk (HIRA or MSRA), implement controls and obtain the applicable Permit to Work before starting the work.
+  * Retain the takeaway on the screen.
+  * Conclude the module and enable progression to the next section.
+  * 31
+IMAGES: image35.png
+
+=== SLIDE 32 ===
+SLIDE TEXTS:
+
+SPEAKER NOTES:
+  * Audio Script
+  * Aura (cheerful, congratulatory): Well done, you have completed block 3 and earned your third star.
+  * 32
+IMAGES: image1.png
+
